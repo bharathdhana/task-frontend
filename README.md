@@ -153,11 +153,3 @@ Common Issues & Solutions
 ## Browser Support
 
 Works on Chrome, Firefox, Safari, Edge, and mobile browsers.
-
-## Need More Technical Details?
-
-See `SPRING_BOOT_API_CONTRACT.md` for detailed backend specifications.
-
-## License
-
-MIT
